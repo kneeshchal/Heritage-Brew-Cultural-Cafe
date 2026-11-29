@@ -177,16 +177,14 @@ No installation or additional dependencies are required.
 
 ## 👥 Team Members
 
-S. No.  Team Member                                                       SAP ID
-
-\---
-
-&#x20;    1     Devashish Singh                                                590040302
-     2     Nishchal Khati                                                 590038447
-     3     Rudra Singh Chauhan                                            590039932
-     4     Shivansh Jakhmola                                              590040798
-     5     Yash Negi                                                      590040321
-     6     Yashowardhan Singh Rathore                                     590039794 
+| S. No. | Team Member | SAP ID |
+|:---:|---|:---:|
+| 1 | Devashish Singh | 590040302 |
+| 2 | Nishchal Khati | 590038447 |
+| 3 | Rudra Singh Chauhan | 590039932 |
+| 4 | Shivansh Jakhmola | 590040798 |
+| 5 | Yash Negi | 590040321 |
+| 6 | Yashowardhan Singh Rathore | 590039794 |
 
 
 ## 🎯 Project Objective
