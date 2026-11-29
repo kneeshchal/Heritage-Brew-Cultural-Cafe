@@ -1,0 +1,85 @@
+/* Heritage Brew — khaki / cream / coffee theme + photo banners */
+:root{--coffee-deep:#2b1a10;--coffee:#4a2e1d;--coffee-soft:#6b4430;--khaki:#cdbb93;--cream:#f4e9d4;--ink-brown:#3a2416;--accent:#7a4a24}
+body{background:var(--coffee-deep);color:var(--cream)}
+.site-header{background:linear-gradient(#2b1a10d9,transparent)}
+.site-header.scrolled{background:#2b1a10f0;border-color:#e8c98f33}
+.nav{--x:0}
+@media(max-width:850px){.nav{background:#2b1a10f5}}
+.marquee{background:#3a2415;border-color:#e8c98f33}
+.footer{background:var(--coffee-deep);border-top:4px solid var(--khaki);color:#d8c7ac}
+.culture-band div{background:var(--coffee-deep)}
+.audio-toggle{background:#2b1a10dd}
+
+/* ---- section tones ---- */
+.tone-cream{background:var(--cream);color:#2b1a10}
+.tone-khaki{background:var(--khaki);color:#2b1a10}
+.tone-coffee{background:var(--coffee);color:var(--cream)}
+.tone-cream p,.tone-khaki p{color:#4a3626}
+.tone-cream .region-card p,.tone-khaki .region-card p,.tone-cream .room-photo-copy p,.tone-khaki .room-photo-copy p{color:#f3ece2}
+.tone-cream .section-head p,.tone-khaki .section-head p{color:#4a3626}
+.tone-cream .eyebrow,.tone-khaki .eyebrow{color:var(--accent)}
+.tone-cream .price,.tone-khaki .price{color:var(--accent);font-weight:600}
+.tone-cream .feature,.tone-khaki .feature,.tone-cream .menu-card,.tone-khaki .menu-card,.tone-cream .detail,.tone-khaki .detail,.tone-cream .artifact-card,.tone-khaki .artifact-card,.tone-cream .drink,.tone-khaki .drink{background:#ffffff66;border:1px solid #4a2e1d33;box-shadow:0 10px 30px #4a2e1d14}
+.tone-khaki .feature,.tone-khaki .menu-card{background:#f4e9d499}
+.tone-coffee .feature,.tone-coffee .menu-card{background:#ffffff0d;border-color:#e8c98f33}
+.tone-cream .btn,.tone-khaki .btn{border-color:var(--coffee);color:var(--coffee-deep)}
+.tone-cream .btn.primary,.tone-khaki .btn.primary{background:var(--coffee);color:var(--cream)}
+.tone-cream .form input,.tone-khaki .form input,.tone-cream .form select,.tone-khaki .form select,.tone-cream .form textarea,.tone-khaki .form textarea{background:#ffffffaa;color:#2b1a10;border-color:#4a2e1d44}
+.tone-cream .notice,.tone-khaki .notice{color:#3a2416;background:#4a2e1d14;border-color:#4a2e1d55}
+.quote-strip.tone-cream,.quote-strip.tone-khaki,.quote-strip.tone-coffee{border-block:1px solid #4a2e1d22}
+.region-card,.photo-room,.atlas-tile{color:#fff}
+
+/* ---- photo banners ---- */
+.page-hero.banner,.hero.banner{background-size:cover!important;background-repeat:no-repeat!important;background-position:var(--pos,center)!important;border-bottom:6px solid var(--khaki)}
+.page-hero.banner{min-height:62vh}
+.page-hero.banner:after{background:linear-gradient(to top,rgba(43,26,16,.94) 0%,rgba(43,26,16,.62) 42%,rgba(43,26,16,.38) 100%)!important}
+.page-hero.banner .eyebrow{color:var(--khaki)}
+.page-hero.banner .page-title{color:var(--cream)}
+.page-hero.banner p{color:#f1e6d2;text-shadow:0 2px 14px #000a}
+.hero.banner h1{color:var(--cream)}
+.hero.banner h1 span{color:var(--khaki)}
+.hero.banner p{color:#f1e6d2;text-shadow:0 2px 14px #000a}
+.hero.banner .btn{border-color:var(--khaki)}
+.hero.banner .btn.primary{background:var(--khaki);color:var(--coffee-deep)}
+.hero.banner:before{opacity:.5}
+.banner-home{--pos:center 38%;background:linear-gradient(rgba(43,26,16,.58),rgba(43,26,16,.78)),url('../assets/images/banner-home.jpg')}
+.banner-regions{--pos:center 42%;background-image:url('../assets/images/banner-regions.jpg')}
+.banner-menu{--pos:center 55%;background-image:url('../assets/images/banner-menu.jpg')}
+.banner-events{--pos:center 40%;background-image:url('../assets/images/banner-events.jpg')}
+.banner-booking{--pos:center 30%;background-image:url('../assets/images/banner-booking.jpg')}
+/* other (region) pages: keep their gradients but fade into coffee, not black */
+.page-hero:not(.banner):after{background:linear-gradient(to top,#2b1a10 0%,transparent 55%),repeating-linear-gradient(90deg,#fff0 0 38px,#fff06 39px 40px)}
+/* centered chapters: let the tone colour run edge to edge */
+.culture-chapter.tone-cream,.culture-chapter.tone-khaki,.culture-chapter.tone-coffee{clip-path:inset(0 -100vmax)}
+.culture-chapter.tone-cream{box-shadow:0 0 0 100vmax var(--cream)}
+.culture-chapter.tone-khaki{box-shadow:0 0 0 100vmax var(--khaki)}
+.culture-chapter.tone-coffee{box-shadow:0 0 0 100vmax var(--coffee)}
+
+/* ---- menu: room photo backgrounds + food photo cards ---- */
+.menu-room{position:relative;isolation:isolate;color:var(--cream);background:linear-gradient(rgba(43,26,16,.30),rgba(43,26,16,.62)),var(--room) center/cover no-repeat}
+.menu-room .section-head h2{color:#fff;text-shadow:0 4px 28px #000c,0 1px 3px #000}
+.menu-room .eyebrow{color:#f3dfae;text-shadow:0 1px 8px #000}
+.menu-room .menu-grid{align-items:stretch}
+.menu-room .menu-card{position:relative;overflow:hidden;min-height:200px;display:flex;flex-direction:column;justify-content:flex-end;padding:26px;border:1px solid #e8c98f66;color:#fff;box-shadow:0 14px 40px #0006;background:rgba(28,16,9,.78);backdrop-filter:blur(6px)}
+.menu-room .menu-card h3{color:#fff;margin:6px 0;text-shadow:0 2px 12px #000;padding-right:126px}
+.menu-room .menu-card .eyebrow{color:var(--khaki)}
+.menu-room .menu-card p{color:#f3e8d5;margin:6px 0 14px}
+.menu-room .menu-card .price{color:var(--khaki);font-weight:600}
+.menu-room .menu-card .food-thumb{position:absolute;top:18px;right:18px;width:104px;height:104px;object-fit:cover;object-position:center;border-radius:50%;border:2px solid var(--khaki);box-shadow:0 8px 24px #000a;background:#3a2416}
+.menu-room .menu-card.no-photo h3{padding-right:0}
+.menu-room .menu-card:hover{transform:translateY(-6px);transition:.3s;border-color:var(--khaki)}
+.menu-room .menu-card:hover .food-thumb{transform:scale(1.06);transition:.3s}
+@media(max-width:850px){.menu-room .menu-card h3{padding-right:112px}.menu-room .menu-card .food-thumb{width:90px;height:90px}}
+
+/* ---- FAQ ---- */
+.faq-wrap{max-width:900px;margin:0 auto}
+.faq-group{margin:0 0 38px}
+.faq-group h3{font-family:'Cormorant Garamond',serif;font-size:1.9rem;margin:0 0 14px;color:var(--coffee-deep)}
+.faq-item{border:1px solid #4a2e1d33;border-radius:16px;background:#ffffff66;margin-bottom:12px;overflow:hidden}
+.faq-item summary{cursor:pointer;list-style:none;padding:18px 54px 18px 22px;font-weight:600;color:#2b1a10;position:relative}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary:after{content:'+';position:absolute;right:22px;top:50%;transform:translateY(-50%);font-size:1.5rem;color:var(--accent);transition:.25s}
+.faq-item[open] summary:after{content:'−'}
+.faq-item[open]{background:#ffffffaa;border-color:var(--accent)}
+.faq-item p{margin:0;padding:0 22px 20px;line-height:1.75;color:#4a3626}
+.faq-item a{text-decoration:underline;color:var(--accent)}
